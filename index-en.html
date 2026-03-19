@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Front-end | Angelina Korzun</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <canvas id="matrix-rain"></canvas>
+
+    <header id="main-header">
+      <nav>
+        <div class="logo">DEV.[ANGELINA]</div>
+
+        <button class="burger-menu" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contacts">Contacts</a></li>
+
+          <li class="lang-switch">
+            <a href="index.html" class="lang-link">RU</a>
+            <span class="separator">/</span>
+            <a href="index-en.html" class="lang-link active">EN</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero-section">
+        <div class="hero-content">
+          <h1>Hello! I'm Angelina — Frontend Developer</h1>
+          <p class="subtitle">
+            HTML5 / CSS3 / JavaScript / AI-Assisted Development
+          </p>
+          <p class="description">
+            I build user-friendly, fast, and beautiful web interfaces. I help
+            businesses and freelance clients turn ideas into working websites. I
+            write clean code, pay attention to detail, and am always in touch.
+            Let's make your next project awesome!
+          </p>
+          <div class="hero-buttons">
+            <a href="#contacts" class="btn-primary">Contact Me</a>
+            <a href="#projects" class="btn-secondary">View Projects</a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <img
+            src="img/photo1.png"
+            alt="Angelina Korzun - Frontend Developer"
+            width="400"
+          />
+        </div>
+      </section>
+
+      <section id="about" class="about-section">
+        <h2 class="gsap-title">Let's get acquainted!</h2>
+        <div class="about-grid">
+          <div class="glow-card">
+            <h3>👩‍💻 My Approach</h3>
+            <p>
+              I love creating things that
+              <span class="text-neon">work and bring value</span>. I don't
+              overcomplicate where things can be done
+              <span class="text-neon">simply and elegantly</span>. My main goal
+              is to release a stable product and ensure that
+              <span class="text-neon">users feel comfortable</span>.
+            </p>
+          </div>
+
+          <div class="glow-card">
+            <h3>⚡ Speed & AI</h3>
+            <p>
+              I actively use AI tools (ChatGPT, GitHub Copilot). They help me
+              <span class="text-neon">automate routine tasks</span> and work
+              <span class="text-neon">2 times faster</span>. I spend the saved
+              time thinking through the logic and UI/UX convenience.
+            </p>
+          </div>
+
+          <div class="glow-card">
+            <h3>🧠 Focus on Results</h3>
+            <p>
+              I don't just mindlessly translate design into code; I
+              <span class="text-neon">dive deep into the product's logic</span>.
+              If I see that an interface can be made more intuitive for the user
+              or more effective for the business, I will
+              <span class="text-neon">always suggest a better alternative</span
+              >.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="skills-section">
+        <h2>My Arsenal</h2>
+        <div class="skills-grid">
+          <div class="glow-card">
+            <h3>🛠 Core Stack</h3>
+            <ul class="neon-list">
+              <li><span class="text-neon">Semantic HTML5</span></li>
+              <li><span class="text-neon">CSS3, Flexbox, CSS Grid</span></li>
+              <li>Tailwind CSS</li>
+              <li><span class="text-neon">JavaScript (ES6+), DOM API</span></li>
+              <li>Responsive & Cross-browser Coding</li>
+              <li>Figma, Git, GitHub</li>
+            </ul>
+          </div>
+
+          <div class="glow-card">
+            <h3>💡 Efficiency</h3>
+            <p></p>
+            <p>
+              I have a <span class="text-neon">B2 level of English</span>, which
+              allows me to read original documentation and
+              <span class="text-neon">implement new features</span>. I am easy
+              to work with: I value clear communication,
+              <span class="text-neon">strictly meet deadlines</span>, and always
+              test the result before delivery.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="qualification">
+        <h2>Qualification</h2>
+        <div class="diploma-grid">
+          <article class="glow-card diploma-card" id="diploma-trigger">
+            <div class="diploma-preview">
+              <img
+                src="img/sertificate.jpg"
+                alt="Web Developer Retraining Diploma"
+                class="diploma-img"
+              />
+              <div class="code-overlay">
+                <span>&lt;certified /&gt;</span>
+              </div>
+            </div>
+            <div class="diploma-info">
+              <h3>Professional Retraining Diploma</h3>
+              <p><strong>Qualification:</strong> Web Developer</p>
+              <p><strong>Status:</strong> Verified ✅</p>
+              <p class="hint text-neon">(Click to enlarge)</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="projects-section">
+        <h2>Completed Projects</h2>
+
+        <article class="project-card glow-card">
+          <div class="project-preview">
+            <img src="./img/flowers-website.jpg" alt="Preview: Crimson Bloom" />
+          </div>
+          <div class="project-info">
+            <h3>Flower Shop UI</h3>
+            <p class="project-desc">
+              Implemented core e-commerce logic. Users can add items to the cart
+              with total price calculation. Features a sliding side drawer for
+              checkout, an item slider, and a beautiful toast notification
+              system.
+            </p>
+            <p class="tech-stack">
+              <strong>Stack:</strong> Semantic HTML, CSS3, Vanilla JS
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/AngelinaMoon15/crimson-bloom-landing"
+                target="_blank"
+                >GitHub Code</a
+              >
+              <a
+                href="https://angelinamoon15.github.io/crimson-bloom-landing/"
+                target="_blank"
+                >Live Demo</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glow-card">
+          <div class="project-preview">
+            <img src="./img/tatu-website.jpg" alt="Preview: Nebula Ink" />
+          </div>
+          <div class="project-info">
+            <h3>Tattoo Studio Website</h3>
+            <p class="project-desc">
+              An atmospheric dark-themed interface. Includes an interactive
+              session cost calculator, dynamic portfolio filtering by category,
+              and a functional FAQ accordion.
+            </p>
+            <p class="tech-stack">
+              <strong>Stack:</strong> HTML5, CSS3, JavaScript (DOM API)
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/AngelinaMoon15/nebula-ink-landing"
+                target="_blank"
+                >GitHub Code</a
+              >
+              <a
+                href="https://angelinamoon15.github.io/nebula-ink-landing/"
+                target="_blank"
+                >Live Demo</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glow-card">
+          <div class="project-preview">
+            <img
+              src="./img/architecture-website.jpg"
+              alt="Preview: Forma Studio"
+            />
+          </div>
+          <div class="project-info">
+            <h3>Architecture Studio Landing Page</h3>
+            <p class="project-desc">
+              A stylish multi-section landing page with smooth scrolling.
+              Features a custom horizontal scroll gallery, pop-up modals, and
+              complex scroll animations (via Intersection Observer).
+            </p>
+            <p class="tech-stack">
+              <strong>Stack:</strong> HTML5, Tailwind CSS, JavaScript
+            </p>
+            <div class="project-links">
+              <a
+                href="https://github.com/AngelinaMoon15/modern-architecture-lp"
+                target="_blank"
+                >GitHub Code</a
+              >
+              <a
+                href="https://angelinamoon15.github.io/modern-architecture-lp/"
+                target="_blank"
+                >Live Demo</a
+              >
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer id="contacts">
+      <div class="footer-content">
+        <h2>I'd love to work together!</h2>
+        <p>
+          Looking for an in-house developer or need a responsible freelancer for
+          a project? <br />
+          I am open to offers and remote collaboration worldwide. Drop me a
+          line, and let's discuss your task.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:DarkAngel1511@mail.ru" class="contact-item"
+            >DarkAngel1511@mail.ru</a
+          >
+          <a
+            href="https://t.me/AngelinaSilver15"
+            class="contact-item"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Telegram</a
+          >
+          <a
+            href="https://github.com/AngelinaMoon15"
+            class="contact-item"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+        </div>
+        <p class="copyright">
+          &copy; 2026. Developed using cutting-edge web technologies.
+        </p>
+      </div>
+    </footer>
+
+    <div class="modal" id="diplomaModal">
+      <div class="modal-content">
+        <button class="close-modal">&times;</button>
+        <img src="img/sertificate.jpg" alt="Diploma enlarged" id="modalImage" />
+      </div>
+    </div>
+  </body>
+</html>

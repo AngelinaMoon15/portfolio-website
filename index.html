@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Front-end | Ангелина Корзун</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <canvas id="matrix-rain"></canvas>
+
+    <header id="main-header">
+      <nav>
+        <div class="logo">DEV.[ANGELINA]</div>
+
+        <button class="burger-menu" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links">
+          <li><a href="#hero">Главная</a></li>
+          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#skills">Навыки</a></li>
+          <li><a href="#projects">Проекты</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+
+          <li class="lang-switch">
+            <a href="index.html" class="lang-link active" aria-label="Русская версия сайта">RU</a>
+            <span class="separator">/</span>
+            <a href="index-en.html" class="lang-link" aria-label="Английская версия сайта">EN</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero-section">
+        <div class="hero-content">
+          <h1>Привет! Я Ангелина — фронтенд-разработчик</h1>
+          <p class="subtitle">HTML5 / CSS3 / JavaScript / AI-Assisted Development</p>
+          <p class="description">
+            Создаю удобные, быстрые и красивые веб-интерфейсы. Помогаю бизнесу и заказчикам 
+            на фрилансе превращать идеи в работающие сайты. Пишу чистый код, внимательна к деталям 
+            и всегда на связи. Давайте сделаем ваш следующий проект классным!
+          </p>
+          <div class="hero-buttons">
+            <a href="#contacts" class="btn-primary">Написать мне</a>
+            <a href="#projects" class="btn-secondary">Смотреть работы</a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <img src="img/photo1.png" alt="Ангелина Корзун - Фронтенд разработчик" width="400" />
+        </div>
+      </section>
+
+      <section id="about" class="about-section">
+        <h2 class="gsap-title">Давайте знакомиться!</h2>
+        <div class="about-grid">
+          
+          <div class="glow-card">
+            <h3>👩‍💻 О подходе</h3>
+            <p>
+              Я люблю создавать вещи, которые <span class="text-neon">работают и приносят пользу</span>. Не усложняю там, 
+              где можно сделать <span class="text-neon">просто и элегантно</span>. Моя главная цель — выпустить 
+              стабильный продукт и сделать так, чтобы <span class="text-neon">пользователям было комфортно</span>.
+            </p>
+          </div>
+
+          <div class="glow-card">
+            <h3>⚡ Скорость и ИИ</h3>
+            <p>
+              Я активно использую нейросети (Gemini, GitHub Copilot). Они помогают мне 
+              <span class="text-neon">автоматизировать рутину</span> и работать <span class="text-neon">в 2 раза быстрее</span>. 
+              Сэкономленное время я трачу на продумывание логики и удобства интерфейса.
+            </p>
+          </div>
+
+          <div class="glow-card">
+            <h3>🧠 Фокус на результат</h3>
+            <p>
+              Я не просто бездумно переношу дизайн в код, а <span class="text-neon">погружаюсь в логику продукта</span>. 
+              Если вижу, что интерфейс можно сделать интуитивнее для пользователя или эффективнее для бизнеса — 
+              я <span class="text-neon">всегда предложу лучшую альтернативу</span>.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="skills" class="skills-section">
+        <h2>Мой арсенал</h2>
+        <div class="skills-grid">
+          
+          <div class="glow-card">
+            <h3>🛠 Базовый стек</h3>
+            <ul class="neon-list">
+              <li><span class="text-neon">Семантический HTML5</span></li>
+              <li><span class="text-neon">CSS3, Flexbox, CSS Grid</span></li>
+              <li>Tailwind CSS</li>
+              <li><span class="text-neon">JavaScript (ES6+), DOM API</span></li>
+              <li>Адаптивная и кроссбраузерная верстка</li>
+              <li>Figma, Git, GitHub</li>
+            </ul>
+          </div>
+
+          <div class="glow-card">
+            <h3>💡 Эффективность</h3>
+            <p>
+              <span class="text-neon">Владею английским (B2)</span>, поэтому читаю оригинальную 
+              документацию и <span class="text-neon">быстро внедряю новые фичи</span>. Со мной легко договориться: я ценю 
+              адекватное общение, <span class="text-neon">строго соблюдаю дедлайны</span> и всегда тестирую результат перед сдачей.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="qualification">
+        <h2>Квалификация</h2>
+        <div class="diploma-grid">
+          <article class="glow-card diploma-card" id="diploma-trigger">
+            <div class="diploma-preview">
+              <img
+                src="img/sertificate.jpg"
+                alt="Диплом о профпереподготовке Веб-разработчик"
+                class="diploma-img"
+              />
+              <div class="code-overlay">
+                <span>&lt;certified /&gt;</span>
+              </div>
+            </div>
+            <div class="diploma-info">
+              <h3>Диплом о профессиональной переподготовке</h3>
+              <p><strong>Квалификация:</strong> Веб-разработчик</p>
+              <p><strong>Статус:</strong> Подтверждено ✅</p>
+              <p class="hint text-neon">(Нажмите, чтобы увеличить)</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="projects-section">
+        <h2>Реализованные проекты</h2>
+        
+        <article class="project-card glow-card">
+          <div class="project-preview">
+            <img src="./img/flowers-website.jpg" alt="Превью: Crimson Bloom" />
+          </div>
+          <div class="project-info">
+            <h3>Интерфейс цветочного магазина</h3>
+            <p class="project-desc">
+              Реализована базовая логика e-commerce. Можно добавлять товары в корзину с пересчетом 
+              суммы, работает боковое выдвижное меню для оформления заказа, слайдер товаров и 
+              система красивых уведомлений.
+            </p>
+            <p class="tech-stack">
+              <strong>Стек:</strong> Semantic HTML, CSS3, Vanilla JS
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/AngelinaMoon15/crimson-bloom-landing" target="_blank">GitHub Code</a>
+              <a href="https://angelinamoon15.github.io/crimson-bloom-landing/" target="_blank">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glow-card">
+          <div class="project-preview">
+            <img src="./img/tatu-website.jpg" alt="Превью: Nebula Ink" />
+          </div>
+          <div class="project-info">
+            <h3>Сайт тату-студии</h3>
+            <p class="project-desc">
+              Атмосферный интерфейс в темной тематике. Внедрен интерактивный калькулятор расчета 
+              стоимости сеанса, настроена динамическая фильтрация портфолио работ и реализован 
+              функциональный FAQ-аккордеон. 
+            </p>
+            <p class="tech-stack">
+              <strong>Стек:</strong> HTML5, CSS3, JavaScript (DOM API)
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/AngelinaMoon15/nebula-ink-landing" target="_blank">GitHub Code</a>
+              <a href="https://angelinamoon15.github.io/nebula-ink-landing/" target="_blank">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card glow-card">
+          <div class="project-preview">
+            <img src="./img/architecture-website.jpg" alt="Превью: Forma Studio" />
+          </div>
+          <div class="project-info">
+            <h3>Лендинг архитектурного бюро</h3>
+            <p class="project-desc">
+              Стильный многосекционный лендинг с плавной прокруткой. Реализована кастомная галерея 
+              с горизонтальным скроллом, всплывающие модальные окна и сложная анимация появления 
+              элементов (через Intersection Observer).
+            </p>
+            <p class="tech-stack">
+              <strong>Стек:</strong> HTML5, Tailwind CSS, JavaScript
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/AngelinaMoon15/modern-architecture-lp" target="_blank">GitHub Code</a>
+              <a href="https://angelinamoon15.github.io/modern-architecture-lp/" target="_blank">Live Demo</a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer id="contacts">
+      <div class="footer-content">
+        <h2>Буду рада поработать вместе!</h2>
+        <p>
+          Ищете разработчика в штат или нужен ответственный исполнитель на проект? <br>
+          Я открыта к предложениям и удаленному сотрудничеству. Напишите мне, и мы обсудим вашу задачу.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:DarkAngel1511@mail.ru" class="contact-item">DarkAngel1511@mail.ru</a>
+          <a href="https://t.me/AngelinaSilver15" class="contact-item" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="https://github.com/AngelinaMoon15" class="contact-item" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <p class="copyright">
+          &copy; 2026. Разработано с использованием передовых веб-технологий.
+        </p>
+      </div>
+    </footer>
+
+    <div class="modal" id="diplomaModal">
+      <div class="modal-content">
+        <button class="close-modal">&times;</button>
+        <img src="img/sertificate.jpg" alt="Диплом крупно" id="modalImage" />
+      </div>
+    </div>
+  </body>
+</html>
